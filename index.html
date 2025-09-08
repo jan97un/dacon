@@ -5,78 +5,97 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
     <script src="js/jquery-3.7.1.min.js"></script>
   </head>
   <body>
     <header>
-      <div class="logo">
-        <a href="#"><img src="images/logo.png" alt="logo" /></a>
-      </div>
-      <div class="nav">
-        <ul class="gnb">
-          <li>
-            <a href="">News</a>
-            <ul class="lnb">
-              <li>
-                <a href="">1분 이슈</a>
-                <a href="">데이콘 아카데미</a>
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="">Introduce</a>
-            <ul class="lnb">
-              <li>
-                <a href="">소개</a>
-                <a href="">연혁</a>
-                <a href="">주요사업분야</a>
-                <a href="">인증현황</a>
-                <a href="">조직도</a>
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="">Solution</a>
-            <ul class="lnb">
-              <li>
-                <a href="">Mflex</a>
-                <a href="">Dflex</a>
-                <a href="">Aflex</a>
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="">Business</a>
-            <ul class="lnb">
-              <li>
-                <a href="">AI</a>
-                <a href="">데이터거버넌스</a>
-                <a href="">클라우드</a>
-                <a href="">Web3</a>
-                <a href="">빅데이터 플랫폼</a>
-                <a href="">바우처</a>
-                <a href="">공공데이터평가대응</a>
-                <a href="">영상콘텐츠제작</a>
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="">Contact</a>
-            <ul class="lnb">
-              <li>
-                <a href="">컨설팅 문의</a>
-                <a href="">채용 정보</a>
-                <a href="">개인정보처리방침</a>
-                <a href="">오시는 길</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
-        <div class="wh-bg"></div>
+      <div class="head-wrap">
+        <div class="logo">
+          <a href="#"><img src="images/logo.png" alt="logo" /></a>
+        </div>
+        <div class="nav">
+          <ul class="gnb">
+            <li>
+              <a href="">News</a>
+              <ul class="lnb">
+                <li>
+                  <a href="">1분 이슈</a>
+                  <a href="">데이콘 아카데미</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="">Introduce</a>
+              <ul class="lnb">
+                <li>
+                  <a href="">소개</a>
+                  <a href="">연혁</a>
+                  <a href="">주요사업분야</a>
+                  <a href="">인증현황</a>
+                  <a href="">조직도</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="">Solution</a>
+              <ul class="lnb">
+                <li>
+                  <a href="">Mflex</a>
+                  <a href="">Dflex</a>
+                  <a href="">Aflex</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="">Business</a>
+              <ul class="lnb">
+                <li>
+                  <a href="">AI</a>
+                  <a href="">데이터거버넌스</a>
+                  <a href="">클라우드</a>
+                  <a href="">Web3</a>
+                  <a href="">빅데이터 플랫폼</a>
+                  <a href="">바우처</a>
+                  <a href="">공공데이터평가대응</a>
+                  <a href="">영상콘텐츠제작</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="">Contact</a>
+              <ul class="lnb">
+                <li>
+                  <a href="">컨설팅 문의</a>
+                  <a href="">채용 정보</a>
+                  <a href="">개인정보처리방침</a>
+                  <a href="">오시는 길</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <div class="wh-bg"></div>
+        </div>
       </div>
     </header>
     <main>
-      <div class="con-visual"></div>
+      <div class="con-visual swiper mySwiper">
+        <ul class="swiper-wrapper visual-wrap">
+          <li class="swiper-slide visual-slide">
+            <a href=""><img src="images/visual1.png" alt="visual1" /></a>
+          </li>
+          <li class="swiper-slide visual-slide">
+            <a href=""><img src="images/visual2.png" alt="visual2" /></a>
+          </li>
+          <li class="swiper-slide visual-slide">
+            <a href=""><img src="images/visual3.png" alt="visual3" /></a>
+          </li>
+        </ul>
+        <div class="swiper-pagination"></div>
+      </div>
       <div class="con-slide"></div>
       <div class="con-info"></div>
     </main>
@@ -87,5 +106,16 @@
       </div>
     </footer>
     <script src="js/index.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
   </body>
 </html>
